@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>太阳系动画 - Three.js</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #000;
+            font-family: Arial, sans-serif;
+        }
+        
+        #info {
+            position: absolute;
+            top: 10px;
+            width: 100%;
+            text-align: center;
+            color: white;
+            z-index: 100;
+            pointer-events: none;
+        }
+        
+        #controls {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            color: white;
+            z-index: 100;
+        }
+        
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div id="info">
+        <h1>太阳系动画</h1>
+        <p>使用鼠标拖动旋转视角，滚轮缩放</p>
+    </div>
+    
+    <div id="controls">
+        <h3>控制面板</h3>
+        <button id="toggleAnimation">暂停/播放</button>
+        <button id="resetCamera">重置视角</button>
+        <br>
+        <label>
+            <input type="checkbox" id="showOrbits" checked> 显示轨道
+        </label>
+        <label>
+            <input type="checkbox" id="showLabels" checked> 显示标签
+        </label>
+    </div>
+
+    <!-- Three.js 库 -->
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/three@0.158.0/examples/jsm/controls/OrbitControls.js"></script>
+
+    <!-- 太阳系动画 -->
+    <script src="js/solarSystem.js"></script>
+</body>
+</html>
